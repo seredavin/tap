@@ -11,7 +11,7 @@ class KafkaProducerUi < Formula
   on_macos do
     on_intel do
       url "https://github.com/seredavin/kafka-test/releases/download/v1.0.7/kafka-producer-ui-darwin-amd64.tar.gz"
-      sha256 "4f3b27f344f9e9d9b72d4fbcdf743a90c14cad57f23b71c7fd8a16cd69251182"
+      sha256 "7928392bf829bb049123315de38b53c21ebff3fad1eda26c7ee5ce01c856cf39"
 
       def install
         bin.install "kafka-producer-ui"
@@ -19,7 +19,7 @@ class KafkaProducerUi < Formula
     end
     on_arm do
       url "https://github.com/seredavin/kafka-test/releases/download/v1.0.7/kafka-producer-ui-darwin-arm64.tar.gz"
-      sha256 "2fc7e999df64ff99e61dfb56a2f468757028b00da2524067c80dd57d643c7513"
+      sha256 "30250c615d6a369ac74f52d7da1667d82b3c97b7c79b4f2fc5c9747d6bcdd466"
 
       def install
         bin.install "kafka-producer-ui"
@@ -31,7 +31,7 @@ class KafkaProducerUi < Formula
     on_intel do
       if Hardware::CPU.is_64_bit?
         url "https://github.com/seredavin/kafka-test/releases/download/v1.0.7/kafka-producer-ui-linux-amd64.tar.gz"
-        sha256 "a6c9781143bf74364564fb21e9314a942018502c5c7943e2024fc409624b3ca0"
+        sha256 "d93463d987fb110cfeb8f9fd4828292d458bce99e8756f9ded1fbd200266c389"
 
         def install
           bin.install "kafka-producer-ui"
@@ -41,7 +41,7 @@ class KafkaProducerUi < Formula
     on_arm do
       if Hardware::CPU.is_64_bit?
         url "https://github.com/seredavin/kafka-test/releases/download/v1.0.7/kafka-producer-ui-linux-arm64.tar.gz"
-        sha256 "7d707188e6b6df82ee8172b2d4bb348fe846428aae2d24ffb36379d5dd9873e5"
+        sha256 "c7713e79ea8ed58c68ee3a4b6c162e038fe529ca8e983ee294446dfa51ced1f0"
 
         def install
           bin.install "kafka-producer-ui"
